@@ -98,11 +98,11 @@
 <br>
 
 ### **Code:**
-- <a href="https://github.com/Armoghan-ul-Mohmin/Student-Record-Keeping-Software-/wiki/main.sql">Student Record Keeping System</a>
-- <a href="https://github.com/Armoghan-ul-Mohmin/Student-Record-Keeping-Software-/wiki/Tables.sql">Tables</a>
-- <a href="/Docs/Primary Keys.sql">Primary Keys</a>
-- <a href="/Docs/Foreign Keys.sql">Foreign Keys</a>
-- <a href="/Docs/Dumping Values.sql">Values</a>
+- <a href="https://github.com/Armoghan-ul-Mohmin/Student-Record-Keeping-Software-/wiki/Student-Record-Keeping-System">Student Record Keeping System</a>
+- <a href="https://github.com/Armoghan-ul-Mohmin/Student-Record-Keeping-Software-/wiki/Tables">Tables</a>
+- <a href="https://github.com/Armoghan-ul-Mohmin/Student-Record-Keeping-Software-/wiki/Primary-Keys">Primary Keys</a>
+- <a href="https://github.com/Armoghan-ul-Mohmin/Student-Record-Keeping-Software-/wiki/Foreign-Keys">Foreign Keys</a>
+- <a href="https://github.com/Armoghan-ul-Mohmin/Student-Record-Keeping-Software-/wiki/Dumping-Values">Values</a>
 - <a href="/Docs/Creating View.sql">Views</a>
 
 
